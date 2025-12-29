@@ -3,6 +3,7 @@
 {
   "compileOnSave": false,
   "compilerOptions": {
+     "noEmitOnError": false,
     "strict": true,
     "noImplicitOverride": true,
     "noPropertyAccessFromIndexSignature": true,
