@@ -5,7 +5,6 @@ import { Employee } from './pages/employee/employee';
 import { LeaveBalance } from './pages/leave-balance/leave-balance';
 import { LeaveRequest } from './pages/leave-request/leave-request';
 
-
 export const routes: Routes = [
     {
         path: '',
